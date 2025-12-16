@@ -1,0 +1,4 @@
+fecha,descripcion,referencia,monto
+2024-05-01,Deposito cliente,ABC123,1000.00
+2024-05-03,Comision bancaria,COM-01,-15.00
+2024-05-05,Transferencia recibida,TRX-888,250.50
